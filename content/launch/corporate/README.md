@@ -49,7 +49,7 @@ Sources: [magnet.me Twickenham companies](https://magnet.me/en/companies/twicken
 
 **Target:** 10 messages a day for 5 days. One yes pays £450.
 
-## 2. Christmas vouchers to partners (£29 / £375)
+## 2. Christmas vouchers to partners (£375)
 
 The voucher files are in `content/launch/vouchers`.
 
@@ -57,9 +57,8 @@ The voucher files are in `content/launch/vouchers`.
 
 > Stuck on what to get him this Christmas?
 >
-> I'm Greg, a strength coach in Richmond for men 40 to 65. Instead of more socks or a gadget that ends up in the loft, I'm doing two gift vouchers this year:
+> I'm Greg, a strength coach in Richmond for men 40 to 65. Instead of more socks or a gadget that ends up in the loft, I'm doing a gift voucher this year:
 >
-> £29: a place on my new January programme, coached by me
 > £375: Sharper Start, five 1:1 sessions in Richmond
 >
 > You get a voucher to print and wrap, valid for 12 months. Message me and I'll sort it the same day.
@@ -68,10 +67,9 @@ The voucher files are in `content/launch/vouchers`.
 
 ### Payhip listing (if you'd rather sell them through your shop)
 
-- **Title:** Sharper Training Gift Voucher: January Programme (£29)
-- **Description:** A place on Greg Sharpe's new January 2027 programme for men 40 to 65. You get a printable voucher straight away, valid for 12 months. To redeem, the recipient messages @sharper_training with the voucher number.
-- **File:** voucher-jan.pdf
-- Same again for Sharper Start at £375, using voucher-start.pdf.
+- **Title:** Sharper Training Gift Voucher: Sharper Start (£375)
+- **Description:** Five 1:1 sessions with Greg Sharpe in Richmond. You get a printable voucher straight away. To redeem, the recipient messages @sharper_training with the voucher number.
+- **File:** voucher-start.pdf
 
 ## 3. Sharper Start 1:1: £375 now
 
