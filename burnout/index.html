@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Burnout Score | Sharper Training</title>
+<meta name="description" content="A 2-minute check for busy people running on empty. Score your energy, spark, switching off and body, and find out where to start. By Greg Sharpe, burnout coach.">
+<meta property="og:title" content="The Burnout Score: are you running on empty?">
+<meta property="og:description" content="12 quick questions. Find out how close you are to burnout, and where to start.">
+<meta property="og:image" content="https://raw.githubusercontent.com/gregorysharpe15-boop/future-proof-score/main/media/carousels/burnout/burnout-1.jpg">
+<link rel="icon" href="../brand/svg/sharper-training-mark.svg">
+<style>
+:root{--teal:#12393a;--teal2:#1b4a4b;--cream:#f4ede4;--copper:#c47a45;--ink:#12393a;--muted:#5d6b6b;--line:#ddd3c6;--good:#2e8a57;--warn:#c98a12;--bad:#c2412d}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+.wrap{max-width:620px;margin:0 auto;padding:24px 18px 60px}
+header{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em;font-size:13px;text-transform:uppercase;color:var(--teal)}
+header img{width:28px;height:28px}
+.hero{background:var(--teal);color:var(--cream);border-radius:18px;padding:28px 24px;margin-top:18px}
+.kick{color:var(--copper);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-family:Anton,Impact,"Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;font-size:44px;line-height:1.05;margin:8px 0 12px}
+h2{font-size:22px;margin:0 0 8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:18px}
+.btn{display:inline-block;background:var(--copper);color:#fff;border:0;border-radius:999px;padding:14px 26px;font-size:17px;font-weight:700;cursor:pointer;width:100%}
+.btn:disabled{opacity:.6}
+.ghost{background:none;border:0;color:var(--teal);font-weight:700;cursor:pointer;padding:10px 0;font-size:15px}
+.progress{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:16px}
+.progress div{height:100%;background:var(--copper);width:0;transition:width .25s}
+.qnum{color:var(--muted);font-size:14px}
+.qtext{font-size:21px;font-weight:700;margin:6px 0 18px}
+.opts{display:grid;gap:10px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:12px;padding:14px 16px;font-size:16px;text-align:left;cursor:pointer;color:var(--ink)}
+.opt:hover,.opt:focus{border-color:var(--copper);outline:none}
+.opt.sel{border-color:var(--copper);background:#fbf3ec}
+.score{font-family:Anton,Impact,sans-serif;font-size:72px;line-height:1;margin:6px 0}
+.band{display:inline-block;padding:4px 12px;border-radius:999px;color:#fff;font-weight:700;font-size:14px}
+.bars{display:grid;gap:12px;margin:18px 0}
+.bar .lab{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
+.bar .track{height:10px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:4px}
+.bar .fill{height:100%;border-radius:6px}
+.focus{background:#fbf3ec;border-left:4px solid var(--copper);padding:14px 16px;border-radius:8px}
+.focus .lab{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--copper)}
+.fields{display:grid;gap:12px;margin:14px 0}
+label{font-size:14px;font-weight:700;display:grid;gap:6px}
+input{font:inherit;padding:12px;border:1px solid var(--line);border-radius:10px}
+.small{font-size:13px;color:var(--muted)}
+.safe{background:var(--teal);color:var(--cream);border-radius:16px;padding:18px 20px;margin-top:18px;font-size:15px}
+.safe strong{color:var(--copper)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="../brand/svg/sharper-training-mark.svg" alt="">Sharper Training</header>
+
+  <section id="intro">
+    <div class="hero">
+      <div class="kick">By Greg Sharpe, burnout coach</div>
+      <h1>Are you running on empty?</h1>
+      <p>12 quick questions, about 2 minutes. Get your Burnout Score across four areas: energy, spark, switching off and your body. Then find out where to start.</p>
+      <button class="btn" id="start">Start the Burnout Score</button>
+    </div>
+    <p class="small" style="margin-top:14px">This is a self-check to help you reflect, not a medical test or diagnosis. Your answers stay on your device.</p>
+  </section>
+
+  <section id="quiz" hidden>
+    <div class="card">
+      <div class="progress"><div id="prog"></div></div>
+      <div class="qnum" id="qnum"></div>
+      <div class="qtext" id="qtext"></div>
+      <div class="opts" id="opts"></div>
+      <button class="ghost" id="back">&larr; Back</button>
+    </div>
+  </section>
+
+  <section id="result" hidden>
+    <div class="card">
+      <div class="kick">Your Burnout Score</div>
+      <div class="score" id="score"></div>
+      <span class="band" id="band"></span>
+      <p id="bandtext" style="margin-top:12px"></p>
+      <div class="bars" id="bars"></div>
+      <div class="focus">
+        <span class="lab">Start here</span>
+        <h2 id="ftitle" style="margin-top:4px"></h2>
+        <p id="ftext" style="margin:0"></p>
+      </div>
+      <button class="ghost" id="again">&#8635; Take it again</button>
+    </div>
+
+    <form class="card" id="signup" action="https://app.kit.com/forms/9976919/subscriptions" method="post" target="_blank">
+      <h2>Get your next steps, and first dibs on My Burnout Reset</h2>
+      <p>Join my email list for practical ways to get your energy back, starting with your lowest area. You'll also hear first when places open on My Burnout Reset, my 6-week online programme starting in January. Unsubscribe any time.</p>
+      <div class="fields">
+        <label for="su-name">First name<input id="su-name" name="fields[first_name]" type="text" autocomplete="given-name" required></label>
+        <label for="su-email">Email<input id="su-email" name="email_address" type="email" autocomplete="email" required></label>
+      </div>
+      <input type="hidden" name="fields[quiz_score]" id="su-score">
+      <input type="hidden" name="fields[weakest_area]" id="su-weak">
+      <input type="hidden" name="fields[signup_source]" value="Burnout Score quiz">
+      <button class="btn" id="su-btn" type="submit">Send me my next steps</button>
+      <p class="small" id="su-msg" role="status"></p>
+    </form>
+
+    <div class="safe">
+      <strong>Struggling?</strong> If you feel low most days, have lost interest in things outside work too, or can't get through the day, please speak to your GP. If you're in crisis, call Samaritans free on 116 123, any time, or 999 in an emergency.
+    </div>
+    <p class="small" style="margin-top:16px">I spent 20 years in corporate, so I know the feeling. I'm with you, mate. Greg, Sharper Training &middot; <a href="https://sharpertraining.co.uk">sharpertraining.co.uk</a></p>
+  </section>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const OPTS=["Never","Rarely","Sometimes","Often","Almost always"];
+const AREAS={energy:"Energy",spark:"Spark",switch:"Switching off",body:"Body"};
+const Q=[
+ ["energy","I feel drained by the middle of the week."],
+ ["energy","The weekend doesn't recharge me any more."],
+ ["energy","I rely on caffeine or sugar to get through the day."],
+ ["spark","I've stopped caring about things at work I used to care about."],
+ ["spark","I feel less good at my job than I used to."],
+ ["spark","I'm shorter with people than I used to be."],
+ ["switch","I check work emails or messages in the evening."],
+ ["switch","I lie awake thinking about work."],
+ ["switch","I feel guilty when I'm not being productive."],
+ ["body","I sleep less than 7 hours on most nights."],
+ ["body","I've stopped moving or exercising regularly."],
+ ["body","I carry tension in my neck, shoulders or jaw."]
+];
+const TIPS={
+ energy:["Refill the tank","Start with sleep and steady fuel: the same bedtime every night, no caffeine after 2pm, and a proper breakfast. Add a 10-minute walk in daylight each morning."],
+ spark:["Get one win a day","When you've stopped caring, small wins bring you back. Pick one task you can finish each day, and do 15 minutes of strength training three times a week. It's proof to yourself that you can still get stronger."],
+ switch:["Build an off switch","Set a hard stop to your working day and put your phone in another room for the evening. Before bed, try 2 to 5 minutes of cyclic sighing: two breaths in through the nose, one long breath out."],
+ body:["Start with your body","Your body is the quickest way back. Three 15-minute strength sessions a week, a daily walk, and 7 hours in bed. Your head usually follows within a few weeks."]
+};
+let i=0, ans=Array(Q.length).fill(null);
+function show(id){["intro","quiz","result"].forEach(s=>$(s).hidden=(s!==id));}
+function render(){
+  $("prog").style.width=(i/Q.length*100)+"%";
+  $("qnum").textContent="Question "+(i+1)+" of "+Q.length;
+  $("qtext").textContent=Q[i][1];
+  $("opts").innerHTML="";
+  OPTS.forEach((o,v)=>{
+    const b=document.createElement("button");
+    b.type="button"; b.className="opt"+(ans[i]===v?" sel":""); b.textContent=o;
+    b.onclick=()=>{ans[i]=v; if(i<Q.length-1){i++;render();}else{finish();}};
+    $("opts").appendChild(b);
+  });
+  $("back").hidden=(i===0);
+}
+function finish(){
+  const tot={},max={};
+  Q.forEach((q,k)=>{tot[q[0]]=(tot[q[0]]||0)+ans[k]; max[q[0]]=(max[q[0]]||0)+4;});
+  const sum=ans.reduce((a,b)=>a+b,0), score=Math.round(sum/(Q.length*4)*100);
+  let band,col,text;
+  if(score<25){band="Running well";col="var(--good)";text="You're in good shape. Keep protecting your sleep, movement and evenings, because that's what keeps you here.";}
+  else if(score<50){band="Running low";col="var(--warn)";text="The warning lights are on. Nothing's broken yet, and this is the easiest time to turn it round with a few small habits.";}
+  else if(score<75){band="Running on empty";col="var(--copper)";text="You're running on fumes. This is the point where small changes matter most, before something forces you to stop.";}
+  else{band="Time to act";col="var(--bad)";text="You're giving a lot more than you're getting back. Please take this seriously, talk to someone you trust, and read the note at the bottom of this page.";}
+  $("score").textContent=score+"/100";
+  $("band").textContent=band; $("band").style.background=col;
+  $("bandtext").textContent=text;
+  $("bars").innerHTML="";
+  const per={};
+  Object.keys(AREAS).forEach(a=>{
+    per[a]=Math.round(tot[a]/max[a]*100);
+    const c=per[a]<25?"var(--good)":per[a]<50?"var(--warn)":per[a]<75?"var(--copper)":"var(--bad)";
+    $("bars").insertAdjacentHTML("beforeend",'<div class="bar"><div class="lab"><span>'+AREAS[a]+'</span><span>'+per[a]+'%</span></div><div class="track"><div class="fill" style="width:'+per[a]+'%;background:'+c+'"></div></div></div>');
+  });
+  const worst=Object.keys(AREAS).reduce((a,b)=>per[b]>per[a]?b:a);
+  $("ftitle").textContent=TIPS[worst][0]; $("ftext").textContent=TIPS[worst][1];
+  $("su-score").value=score; $("su-weak").value=AREAS[worst];
+  show("result"); window.scrollTo(0,0);
+}
+$("signup").addEventListener("submit",async e=>{
+  e.preventDefault();
+  const f=e.target, btn=$("su-btn"), msg=$("su-msg");
+  btn.disabled=true; msg.textContent="Sending…";
+  try{
+    await fetch(f.action,{method:"POST",body:new FormData(f),mode:"no-cors"});
+    f.querySelector(".fields").hidden=true; btn.hidden=true;
+    msg.textContent="Done. Check your inbox (and your spam folder) for an email from Greg at Sharper Training.";
+  }catch(err){
+    btn.disabled=false;
+    msg.textContent="That didn't go through. Check your connection and try again.";
+  }
+});
+$("start").onclick=()=>{i=0;show("quiz");render();};
+$("back").onclick=()=>{if(i>0){i--;render();}};
+$("again").onclick=()=>{ans=Array(Q.length).fill(null);i=0;show("quiz");render();};
+</script>
+</body>
+</html>
