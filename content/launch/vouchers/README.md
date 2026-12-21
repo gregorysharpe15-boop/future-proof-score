@@ -20,3 +20,5 @@ When they pay: fill in the voucher, send the PDF, add a line to your list.
 
 
 The £29 voucher was dropped on 7 Dec 2026 (not selling). Vouchers now start at £80 (Greg, 5 Dec): 1:1 sessions from £80, or Sharper Start £375. Printable files now exist for both: £80 (one session) and £375 (Sharper Start). The £80 one was added 14 Dec 2026.
+
+last-minute-post.jpg (added 21 Dec 2026): 4:5 picture for Instagram and WhatsApp, both vouchers, "DM me FUTURE before Christmas Eve".

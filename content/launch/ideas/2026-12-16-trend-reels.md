@@ -1,6 +1,6 @@
 # Two trend reels to film (16 Dec 2026)
 
-Both are talking heads to your phone, one take each, 10 minutes all in. Film the study one first: it goes out Fri 18 Dec at 6pm, a slot that's empty right now. The recap goes out Wed 30 Dec at 10am, the week people think about January, so it sells the Sharper Reset.
+Both are talking heads to your phone, one take each, 10 minutes all in. Film the study one first: it goes out Fri 18 Dec at 6pm, a slot that's empty right now. The recap goes out Wed 30 Dec at 10am, the week people think about January, so it sells My Burnout Reset.
 
 Send the clips here and I'll caption them and book them in Metricool as a nudge (you tap to publish), plus the YouTube Short.
 
@@ -79,7 +79,7 @@ Winner: **"I'm 51. Felt like I'd done nothing this year. Then I looked back."**
 > I'm 51. Felt like I'd done nothing this year. Then I looked back.
 > [month clips, no talking, about 1 second each]
 > Not bad for a bloke who was running on empty.
-> January, I'm taking 10 men through the Sharper Reset. Comment FUTURE if one of them's you.
+> January, I'm taking 10 people through My Burnout Reset. Comment FUTURE if one of them's you.
 
 ### Month clips: you pick these
 
@@ -100,7 +100,7 @@ I only know your last few months for sure, so pick one clip or photo from your p
 | 3–4s | You, small turn of the head | Then I looked back | Beat drops here |
 | 4–16s | 12 month clips, about 1 second each | Month + 3–4 words on each | Fast cuts on the beat |
 | 16–18s | You to camera, smiling | Not bad for a bloke running on empty | |
-| 18–22s | You to camera | Sharper Reset, January. Comment FUTURE | End on your face |
+| 18–22s | You to camera | My Burnout Reset, January. Comment FUTURE | End on your face |
 
 ### Caption
 
@@ -110,7 +110,7 @@ I only know your last few months for sure, so pick one clip or photo from your p
 >
 > If you're telling yourself the same thing tonight, scroll back. You've probably done more than you think.
 >
-> January: Sharper Reset, 10 places, £247 early bird. Comment FUTURE and I'll send you the details.
+> January: My Burnout Reset, 10 places, £247 early bird. Comment FUTURE and I'll send you the details.
 >
 > What's one thing you did this year you're proud of? Tell me below 👇
 >
@@ -118,4 +118,4 @@ I only know your last few months for sure, so pick one clip or photo from your p
 >
 > #menover40 #yearinreview #menshealth #over40fitness #sharpertraining
 
-Check before posting: the Sharper Reset price and the early-bird date are still right.
+Check before posting: the My Burnout Reset price and the early-bird date are still right.
