@@ -179,12 +179,15 @@ $("signup").addEventListener("submit",async e=>{
   const f=e.target, btn=$("su-btn"), msg=$("su-msg");
   btn.disabled=true; msg.textContent="Sending…";
   try{
-    await fetch(f.action,{method:"POST",body:new FormData(f),mode:"no-cors"});
+    const r=await fetch(f.action,{method:"POST",body:new FormData(f),headers:{Accept:"application/json"}});
+    const d=await r.json();
+    if(d.status==="quarantined"&&d.url){window.location.href=d.url;return;}
+    if(d.status!=="success")throw new Error("signup failed");
     f.querySelector(".fields").hidden=true; btn.hidden=true;
     msg.textContent="Done. Check your inbox (and your spam folder) for an email from Greg at Sharper Training.";
   }catch(err){
     btn.disabled=false;
-    msg.textContent="That didn't go through. Check your connection and try again.";
+    msg.textContent="That didn't go through. Check your email address and try again.";
   }
 });
 $("start").onclick=()=>{i=0;show("quiz");render();};
