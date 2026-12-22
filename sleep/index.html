@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5 Sleep Fixes for 40+ | Sharper Training</title>
+<meta name="description" content="Sleeping worse than you did at 30? Five simple sleep habits for busy men and women over 40, from Greg Sharpe, burnout coach. Pick one, give it 7 days.">
+<meta property="og:title" content="5 sleep fixes for 40+: pick one, give it 7 days">
+<meta property="og:description" content="Waking at 3am? Five simple habits from Greg Sharpe, burnout coach.">
+<meta property="og:image" content="https://raw.githubusercontent.com/gregorysharpe15-boop/future-proof-score/main/media/carousels/sleep/sleep-v2-1.jpg">
+<link rel="icon" href="../brand/svg/sharper-training-mark.svg">
+<style>
+:root{--teal:#12393a;--teal2:#1b4a4b;--cream:#f4ede4;--copper:#c47a45;--ink:#12393a;--muted:#5d6b6b;--line:#ddd3c6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+.wrap{max-width:620px;margin:0 auto;padding:24px 18px 60px}
+header{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em;font-size:13px;text-transform:uppercase;color:var(--teal)}
+header img{width:28px;height:28px}
+.hero{background:var(--teal);color:var(--cream);border-radius:18px;padding:28px 24px;margin-top:18px}
+.kick{color:var(--copper);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-family:Anton,Impact,"Arial Narrow Bold",sans-serif;font-weight:400;text-transform:uppercase;font-size:42px;line-height:1.05;margin:8px 0 12px}
+h2{font-size:22px;margin:0 0 6px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:16px}
+.habit{display:grid;grid-template-columns:64px 1fr;gap:8px 14px;align-items:start}
+.num{font-family:Anton,Impact,sans-serif;font-size:48px;line-height:1;color:var(--copper)}
+.habit p{margin:4px 0 0}
+.why{color:var(--muted);font-size:15px}
+.pick{margin-top:12px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;cursor:pointer}
+.pick input{width:20px;height:20px;accent-color:var(--copper)}
+.days{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.day{width:38px;height:38px;border-radius:10px;border:2px solid var(--line);background:#fff;font-weight:700;color:var(--ink);cursor:pointer}
+.day.on{background:var(--copper);border-color:var(--copper);color:#fff}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--copper);color:#fff;border-radius:999px;padding:14px 22px;font-size:17px;font-weight:700;margin-top:12px}
+.btn.alt{background:var(--teal)}
+.small{font-size:13px;color:var(--muted)}
+.cta{background:var(--teal);color:var(--cream);border-radius:16px;padding:22px;margin-top:18px}
+.cta h2{color:var(--cream)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="../brand/svg/sharper-training-mark.svg" alt="">Sharper Training</header>
+
+  <div class="hero">
+    <div class="kick">For men and women 40+ · by Greg Sharpe, burnout coach</div>
+    <h1>Sleeping worse than you did at 30?</h1>
+    <p>Waking at 3am usually isn't your age. It's your day. Here are the 5 fixes I start with for everyone I coach.</p>
+    <p><strong>Don't do all 5.</strong> Tick the one you'll try, then tap a day each time you do it. Give it 7 days.</p>
+  </div>
+
+  <div id="habits"></div>
+
+  <div class="cta">
+    <h2>Knackered all the time, even after a good night?</h2>
+    <p>Sleep is week 1 of My Burnout Reset, my coaching programme starting in January. Find out how close you are to burnout first. It takes 2 minutes.</p>
+    <a class="btn" href="../burnout/">Take the free Burnout Score</a>
+    <a class="btn alt" href="https://sharpertraining.co.uk">More about my coaching</a>
+  </div>
+
+  <p class="small" style="margin-top:16px">These are general habits, not medical advice. If you're struggling with sleep for weeks, snore heavily or feel low, speak to your GP. Your ticks stay on your phone.</p>
+</div>
+
+<script>
+var HABITS=[
+  ["Same wake time","Up at the same time every day, weekends too.","Your body clock loves routine. Bedtime starts to sort itself out."],
+  ["Daylight first thing","10 minutes outside within an hour of waking.","Morning light sets your body clock for a better night."],
+  ["Caffeine cut-off","Last coffee by midday.","Caffeine hangs around for hours, long after you stop feeling it. An afternoon coffee is still in you at bedtime."],
+  ["Go easy on the nightcap","Alcohol knocks you out but wrecks your deep sleep.","Try a few dry nights and notice how you wake up."],
+  ["2 minutes of quiet","Lights low, phone charging in the kitchen, slow breathing before bed.","In for 4, out for 6, five times. Let your heart rate settle."]
+];
+var KEY="sharper-sleep-v1",state={pick:null,days:{}};
+try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s==="object")state=s;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
+function render(){
+  var box=document.getElementById("habits");box.innerHTML="";
+  HABITS.forEach(function(h,i){
+    var c=document.createElement("div");c.className="card";
+    var picked=state.pick===i, done=(state.days[i]||[]);
+    c.innerHTML='<div class="habit"><div class="num">0'+(i+1)+'</div><div><h2>'+h[0]+'</h2><p><strong>'+h[1]+'</strong></p><p class="why">'+h[2]+'</p>'+
+      '<label class="pick"><input type="radio" name="pick" '+(picked?'checked':'')+'> This is my one</label>'+
+      (picked?'<div class="days">'+[1,2,3,4,5,6,7].map(function(d){return '<button class="day'+(done.indexOf(d)>-1?' on':'')+'" data-d="'+d+'" aria-label="Day '+d+'">'+d+'</button>';}).join('')+'</div>'+
+      (done.length===7?'<p><strong>7 days done. Nice one. Keep it, and add the next one.</strong></p>':''):'')+
+      '</div></div>';
+    c.querySelector("input").addEventListener("change",function(){state.pick=i;save();render();});
+    c.querySelectorAll(".day").forEach(function(b){b.addEventListener("click",function(){
+      var d=+b.dataset.d,arr=state.days[i]||[],k=arr.indexOf(d);
+      if(k>-1)arr.splice(k,1);else arr.push(d);state.days[i]=arr;save();render();});});
+    box.appendChild(c);
+  });
+}
+render();
+</script>
+</body>
+</html>
