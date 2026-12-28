@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sharper Training | Burnout and strength coach, 40+</title>
+<meta name="description" content="Burnout and strength coach for busy men and women 40+. My Burnout Reset, six weeks online, or 1:1 personal training in Richmond and Twickenham.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0e2a37;--deep:#0a202b;--ink:#f3f6f5;--soft:#b9c9cd;--copper:#dd8449;--teal:#3f9da3;--pale:#e8efed;--dark:#10303d}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:1.02;text-transform:uppercase;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,6.4vw,76px)}h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:34px}
+p{margin:0}a{color:inherit}.w{max-width:1140px;margin:auto;padding-inline:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;background:var(--copper);color:#14202a;font:700 17px/1.2 "Public Sans",sans-serif;text-decoration:none;border:0;border-radius:4px;cursor:pointer;text-align:center}
+.btn:hover{background:#ee9a62}:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header{background:var(--deep)}header .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 "Big Shoulders Display",Impact,sans-serif;text-transform:uppercase}.logo img{width:36px;height:36px}
+header .btn{min-height:44px;padding:8px 16px;font-size:15px}
+.hero .w{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:end;padding-top:64px}
+.hero .t{padding-bottom:64px;display:grid;gap:22px;justify-items:start}.hero p{font-size:19px;color:var(--soft);max-width:34em}
+.hero img{display:block;width:100%;height:min(560px,70vh);object-fit:cover;object-position:50% 12%}
+.g a{font-weight:700;text-underline-offset:4px}.g b{color:var(--copper)}
+.pick{background:var(--pale);color:var(--dark);padding-block:72px}.pick>.w>h2{margin-bottom:32px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.o{padding:32px;border-radius:6px;display:flex;flex-direction:column;gap:18px;background:#fff}.o.a{background:var(--dark);color:var(--ink)}
+.who{font-weight:600}.price{font:800 46px/1 "Big Shoulders Display",Impact,sans-serif}.price small{font:600 16px/1.4 "Public Sans",sans-serif;display:block;margin-top:6px}
+.o ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}.o li{padding-left:18px;border-left:3px solid var(--teal)}
+.o .btn{margin-top:auto;width:100%}.fine{font-size:15px;color:var(--soft)}
+.rates{display:grid}.rates div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #cfdad9}.rates b{font-size:20px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;border-top:1px solid #35525e;padding-top:18px}form p,form button{grid-column:1/-1}
+label{display:grid;gap:4px;font-size:15px;font-weight:600}input{font:16px "Public Sans",sans-serif;min-height:48px;padding:8px 12px;border:1px solid #6d8791;border-radius:4px;background:#fff;color:#14202a}
+.line{background:none;color:var(--ink);border:2px solid var(--copper)}.line:hover{background:#1b4352}
+.said{padding-block:72px}.said h2{margin-bottom:8px}.qs{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:32px}
+.qs figure{margin:0;display:grid;gap:12px;align-content:start}.qs blockquote{margin:0;font-size:18px}.qs figcaption{color:var(--soft);font-size:15px}.qs figcaption b{color:var(--ink)}
+.me{background:var(--deep);padding-block:72px}.me .w{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}.me div div{display:grid;gap:16px}.me .fine{border-top:1px solid #35525e;padding-top:16px}
+.faq{padding-block:72px}.faq dl{margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}.faq dt{font-weight:700;font-size:19px}.faq dd{margin:6px 0 0;color:var(--soft)}
+.end{background:var(--copper);color:#14202a;padding-block:56px}.end .w{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}.end .btn{background:#10303d;color:#fff}
+footer{background:var(--deep);padding-block:28px;font-size:15px}footer .w{display:flex;flex-wrap:wrap;gap:8px 24px}footer a{padding-block:8px}footer span{padding-block:8px;color:var(--soft)}
+@media(max-width:800px){.hero .w,.two,.me .w,.faq dl{grid-template-columns:minmax(0,1fr)}.hero .w{padding-top:40px;gap:28px}.hero .t{padding-bottom:0}.hero img{height:380px}.qs{grid-template-columns:minmax(0,1fr)}.o{padding:24px 20px}.hero .btn{width:100%}.pick,.said,.me,.faq{padding-block:52px}.me .w{gap:20px}}
+@media(max-width:480px){form{grid-template-columns:minmax(0,1fr)}.logo{font-size:20px}}
+</style>
+</head>
+<body id="top">
+<header><div class="w"><a class="logo" href="#top"><img src="mark.svg" alt="">Sharper Training</a><a class="btn" href="#choose">See the options</a></div></header>
+<main>
+<section class="hero"><div class="w"><div class="t">
+<h1>Knackered all the time? Let's fix that.</h1>
+<p>I'm Greg, a burnout and strength coach for busy men and women over 40. I spent 20 years in corporate and burnt out myself. I'll help you sleep better, get strong again and switch off.</p>
+<a class="btn" href="https://calendly.com/gregorysharpe15/15mins-with-greg-chat">Book a free 15mins with Greg chat</a>
+<p class="g"><b aria-hidden="true">★★★★★</b> <a href="https://maps.google.com/maps?cid=11188099467193785315">5.0 on Google</a></p>
+</div><img src="greg.jpg" alt="Greg Sharpe smiling, wearing a grey jumper"></div></section>
+
+<section class="pick" id="choose"><div class="w"><h2>Two ways to work with me</h2><div class="two">
+<article class="o a" id="reset"><h3>My Burnout Reset</h3><p class="who">Online, from anywhere. For ages 40 to 65.</p>
+<p class="price">£247<small>Early bird until 18 January, then £297. Six weeks, 10 places.</small></p>
+<ul><li><b>Sleep.</b> We sort this first, because everything else is harder without it.</li><li><b>Move.</b> Online strength sessions and daily walks that fit your week.</li><li><b>Switch off.</b> Breathwork, boundaries and phone-free evenings.</li></ul>
+<p>Starts Monday 1 February. Bookings open Monday 4 January.</p>
+<a class="btn" href="https://calendly.com/gregorysharpe15/15mins-with-greg-chat">Book a free 15mins with Greg chat</a>
+<form id="signup" action="https://app.kit.com/forms/9976919/subscriptions" method="post">
+<p><b>Or join the waitlist</b> and hear first when bookings open.</p>
+<label>First name<input id="fn" name="fields[first_name]" autocomplete="given-name"></label>
+<label>Email<input id="em" type="email" name="email_address" autocomplete="email" required></label>
+<button class="btn line">Join the waitlist</button><p class="fine" role="status" id="msg">You'll join my email list. Unsubscribe any time.</p></form>
+</article>
+<article class="o" id="pt"><h3>1:1 personal training</h3><p class="who">In person, around Richmond and Twickenham.</p>
+<p class="price">From £70<small>A session, when you book ten.</small></p>
+<div class="rates"><div><span>One session</span><b>£80</b></div><div><span>Five sessions</span><b>£375</b></div><div><span>Ten sessions</span><b>£700</b></div></div>
+<ul><li>A plan built around you, your week and any old injuries.</li><li>50 minutes of coaching: strength, mobility and pad work.</li><li>We start where you are and build up properly.</li></ul>
+<a class="btn" href="https://calendly.com/gregorysharpe15/15mins-with-greg-chat">Book a free 15mins with Greg chat</a></article>
+</div></div></section>
+
+<section class="said"><div class="w"><h2>What clients say</h2><div class="qs">
+<figure><blockquote>“I was nervous to get back in the gym, but Greg made me feel very safe.”</blockquote><figcaption><b>Katy</b>, Twickenham</figcaption></figure>
+<figure><blockquote>“Our sessions are always different and fun, but also progressive, helping me to keep improving!”</blockquote><figcaption><b>Jon</b>, client for many years</figcaption></figure>
+<figure><blockquote>“He knows exactly when to push you out of your comfort zone and when to adapt.”</blockquote><figcaption><b>Zoe</b>, mid-40s, Twickenham</figcaption></figure>
+</div></div></section>
+
+<section class="me"><div class="w"><h2>I've been where you are</h2><div><div>
+<p>I started out as a trainer in London in the 90s, then spent 20 years in corporate marketing. The stress, the commute and the bad sleep caught up with me. In 2025 I left for good.</p>
+<p>Now I coach people who are where I was: busy, tired and putting themselves last. No beasting, no two-hour gym days. A steady plan you can stick to.</p>
+<p class="fine">Level 3 Personal Trainer. Certified in movement and sports, nutrition and wellbeing, and breathwork. Fully insured.</p></div></div></div></section>
+
+<section class="faq"><div class="w"><h2>Good to know</h2><dl>
+<div><dt>Which one is right for me?</dt><dd>That's what the free chat is for. If you'd like a head start, <a href="https://gregorysharpe15-boop.github.io/future-proof-score/burnout/">take the 2-minute Burnout Score</a>.</dd></div>
+<div><dt>I'm not fit, or I've got an old injury.</dt><dd>That's fine. We start where you are, not where you think you should be.</dd></div>
+<div><dt>What happens on the chat?</dt><dd>You tell me what's going on and I tell you honestly if I can help. No pressure.</dd></div>
+<div><dt>Is this medical care?</dt><dd>No, it's coaching, not medical or psychological care. If you're struggling, please speak to your GP.</dd></div>
+</dl></div></section>
+
+<section class="end"><div class="w"><h2>Fifteen minutes. That's the first step.</h2><a class="btn" href="https://calendly.com/gregorysharpe15/15mins-with-greg-chat">Book a free 15mins with Greg chat</a></div></section>
+</main>
+<footer><div class="w"><span>© 2026 Sharper Training</span><a href="tel:+447889477526">07889 477526</a><a href="mailto:gregorysharpe15@gmail.com">gregorysharpe15@gmail.com</a><a href="https://instagram.com/sharper_training">Instagram</a><a href="https://www.youtube.com/@sharpertraininguk">YouTube</a></div></footer>
+<script>
+{const f=document.getElementById('signup'),m=document.getElementById('msg'),b=f.querySelector('button');
+f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;m.textContent='Sending…';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}),d=await r.json();
+if(d.status==='quarantined'&&d.url){location.href=d.url;return}
+if(d.status!=='success')throw 0;f.reset();b.hidden=true;m.textContent='Done. Check your inbox (and spam folder) for an email from me.'}
+catch{b.disabled=false;m.textContent="That didn't go through. Check your email address and try again."}})}
+</script>
+</body></html>
